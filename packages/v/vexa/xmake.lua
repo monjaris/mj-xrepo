@@ -4,6 +4,7 @@ package("vexa")
     add_urls("https://github.com/monjaris/vexa.git")
     set_license("MIT")
 
+    add_deps("preluder")
     add_deps("tiny-fmt")
     add_links("vexa")
 
